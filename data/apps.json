@@ -10,8 +10,8 @@
       "standard": {
         "halfYear": 2000,
         "year": 3500,
-        "halfYearUrl": "https://buy.stripe.com/cNi5kD90j2P8eMa62A4wM01",
-        "yearUrl": "https://buy.stripe.com/fZudR9ekD2P87jIdv24wM02"
+        "halfYearUrl": "",
+        "yearUrl": ""
       },
       "premium": { "month": 480, "year": 4800 },
       "currency": "JPY",

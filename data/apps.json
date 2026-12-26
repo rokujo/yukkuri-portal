@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "site": {
     "name": "ゆっくり塾",
     "tagline": "ゆっくり塾の、ありそうでなかった学習アプリ",
@@ -398,17 +398,19 @@
     },
     {
       "id": "japanese-kanbun-kukei",
-      "name": "ゆっくり漢文句形100",
+      "name": "漢文句形100＋重要漢字100",
       "subject": "japanese",
       "category": "kanbun",
-      "description": "(Ankiで搭載予定)句形はこれだけ！スピードマスター。",
-      "url": "",
-      "status": "planned",
+      "description": "(Ankiアプリ)大学入試必須の漢文句形100と重要漢字100を縦書き訓点付きで収録。スピードマスター。",
+      "url": "https://anki-seven-black.vercel.app/decks/kanbun",
+      "status": "production",
       "access": "free",
       "icon": "🀄",
       "tags": [
         "漢文",
-        "句形"
+        "句形",
+        "重要漢字",
+        "Anki"
       ],
       "targetLevel": [
         "高校"
@@ -416,7 +418,7 @@
       "techStack": [
         "Anki"
       ],
-      "lastUpdated": "2025-04-30"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "math-formula-drill",

@@ -421,6 +421,33 @@
       "lastUpdated": "2026-12-27"
     },
     {
+      "id": "math-shote-drill",
+      "name": "数学初手瞬殺ドリル",
+      "subject": "math",
+      "category": "drill",
+      "description": "紙とペン不要・スマホ完結で高校数学の「最初の一手（解法方針）」を瞬時に判定。文理共通（ⅠAⅡBC）100定石＋理系（数Ⅲ・C）40定石、各3パターンの計420問相当を収録（数値ランダム切替・API不要）。",
+      "url": "https://math-shote-drill.vercel.app/",
+      "status": "production",
+      "access": "free",
+      "icon": "⚡",
+      "tags": [
+        "数学",
+        "初手",
+        "定石",
+        "共テ",
+        "国公立二次",
+        "数Ⅲ"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "KaTeX"
+      ],
+      "lastUpdated": "2026-12-27"
+    },
+    {
       "id": "math-formula-drill",
       "name": "数学公式即答ドリル",
       "subject": "math",

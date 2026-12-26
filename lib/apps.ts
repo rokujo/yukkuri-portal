@@ -114,8 +114,15 @@ export function isClickable(app: AppData): boolean {
   return true;
 }
 
+function parseDateJst(dateStr: string): Date {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) {
+    return new Date(`${dateStr}T00:00:00+09:00`);
+  }
+  return new Date(dateStr);
+}
+
 export function isNew(app: AppData, today: Date = new Date()): boolean {
-  const updated = new Date(app.lastUpdated);
+  const updated = parseDateJst(app.lastUpdated);
   if (Number.isNaN(updated.getTime())) return false;
   const diffMs = today.getTime() - updated.getTime();
   const days = diffMs / (1000 * 60 * 60 * 24);
@@ -129,7 +136,7 @@ export function getRecentlyUpdatedGroups(
   const todayMs = today.getTime();
   const windowMs = daysWindow * 24 * 60 * 60 * 1000;
   const within = data.apps.filter((app) => {
-    const updated = new Date(app.lastUpdated).getTime();
+    const updated = parseDateJst(app.lastUpdated).getTime();
     if (Number.isNaN(updated)) return false;
     const diff = todayMs - updated;
     return diff >= 0 && diff <= windowMs;

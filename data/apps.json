@@ -13,14 +13,30 @@
         "halfYearUrl": "",
         "yearUrl": ""
       },
-      "premium": { "month": 480, "year": 4800 },
+      "premium": {
+        "month": 480,
+        "year": 4800
+      },
       "currency": "JPY",
-      "paymentMethods": ["クレジットカード決済（Stripe）", "note内の決済（一部商品）"],
+      "paymentMethods": [
+        "クレジットカード決済（Stripe）",
+        "note内の決済（一部商品）"
+      ],
       "studentsFree": true,
       "passwordRotationMonths": 6
     }
   },
-  "subjectOrder": ["english", "japanese", "math", "chemistry", "biology", "history", "civics", "information", "general"],
+  "subjectOrder": [
+    "english",
+    "japanese",
+    "math",
+    "chemistry",
+    "biology",
+    "history",
+    "civics",
+    "information",
+    "general"
+  ],
   "apps": [
     {
       "id": "anki",
@@ -28,13 +44,21 @@
       "subject": "english",
       "category": "general",
       "description": "覚えたい単語や表現を自動的に復習。例文や和訳はAIがサポート。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/my-decks",
       "status": "production",
       "access": "free",
       "icon": "🗂️",
-      "tags": ["英語", "単語", "Anki"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "英語",
+        "単語",
+        "Anki"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-28"
     },
     {
@@ -43,14 +67,21 @@
       "subject": "english",
       "category": "grammar",
       "description": "(Ankiアプリ）大学受験用単語集2000語を精選。英語はまずここから始める。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/yukkuri2000",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🔤",
-      "tags": ["英語", "単語", "Anki"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "英語",
+        "単語",
+        "Anki"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-07-15"
     },
     {
@@ -63,9 +94,18 @@
       "status": "production",
       "access": "free",
       "icon": "📘",
-      "tags": ["英語", "速読", "読解", "長文"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "英語",
+        "速読",
+        "読解",
+        "長文"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-05-22"
     },
     {
@@ -78,9 +118,17 @@
       "status": "production",
       "access": "free",
       "icon": "📕",
-      "tags": ["英語", "読解", "長文"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "英語",
+        "読解",
+        "長文"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-05-29"
     },
     {
@@ -94,9 +142,19 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "🧠",
-      "tags": ["英語", "単語", "AI", "Anki"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js", "Gemini API"],
+      "tags": [
+        "英語",
+        "単語",
+        "AI",
+        "Anki"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "Gemini API"
+      ],
       "lastUpdated": "2026-04-30"
     },
     {
@@ -110,9 +168,18 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "📖",
-      "tags": ["英語", "リーディング", "AI"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js", "Gemini API"],
+      "tags": [
+        "英語",
+        "リーディング",
+        "AI"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "Gemini API"
+      ],
       "lastUpdated": "2026-04-30"
     },
     {
@@ -121,14 +188,21 @@
       "subject": "english",
       "category": "grammar",
       "description": "(Ankiアプリ）英文法・語法の問題が1000問以上。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/english-grammar",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "📝",
-      "tags": ["英語", "文法", "Anki"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "英語",
+        "文法",
+        "Anki"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-04"
     },
     {
@@ -142,9 +216,19 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "✍️",
-      "tags": ["英語", "ライティング", "AI", "添削"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js", "Gemini API"],
+      "tags": [
+        "英語",
+        "ライティング",
+        "AI",
+        "添削"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "Gemini API"
+      ],
       "lastUpdated": "2026-04-30"
     },
     {
@@ -153,14 +237,22 @@
       "subject": "english",
       "category": "writing",
       "description": "(Ankiアプリ)英作文を書くための基礎体力。中学レベル・高校レベル両方用意。高校生でも意外と中学レベルができない。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/ja-en_hs_v2",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "📒",
-      "tags": ["英語", "ライティング", "Anki"],
-      "targetLevel": ["中学", "高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "英語",
+        "ライティング",
+        "Anki"
+      ],
+      "targetLevel": [
+        "中学",
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-08-09"
     },
     {
@@ -174,9 +266,20 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "🗣️",
-      "tags": ["英語", "スピーキング", "AI", "音声"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js", "Gemini API", "Google TTS"],
+      "tags": [
+        "英語",
+        "スピーキング",
+        "AI",
+        "音声"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "Gemini API",
+        "Google TTS"
+      ],
       "lastUpdated": "2026-04-30"
     },
     {
@@ -190,9 +293,22 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "🎧",
-      "tags": ["英語", "リスニング", "AI", "共テ", "英検", "TEAP"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js", "Gemini API", "Google TTS"],
+      "tags": [
+        "英語",
+        "リスニング",
+        "AI",
+        "共テ",
+        "英検",
+        "TEAP"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "Gemini API",
+        "Google TTS"
+      ],
       "lastUpdated": "2025-04-30"
     },
     {
@@ -206,9 +322,18 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "📰",
-      "tags": ["現代文", "要約", "AI"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js", "Gemini API"],
+      "tags": [
+        "現代文",
+        "要約",
+        "AI"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "Gemini API"
+      ],
       "lastUpdated": "2025-04-30"
     },
     {
@@ -217,14 +342,20 @@
       "subject": "japanese",
       "category": "kobun",
       "description": "(Ankiアプリ)独自にセレクトした288単語。例文アリ。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/yukkuri_k",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🎴",
-      "tags": ["古文", "単語"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "古文",
+        "単語"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-04-30"
     },
     {
@@ -237,9 +368,17 @@
       "status": "production",
       "access": "free",
       "icon": "📜",
-      "tags": ["古文", "多読", "読解"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "古文",
+        "多読",
+        "読解"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -252,9 +391,17 @@
       "status": "planned",
       "access": "free",
       "icon": "🧩",
-      "tags": ["古文", "品詞分解", "文法"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "古文",
+        "品詞分解",
+        "文法"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2025-04-30"
     },
     {
@@ -267,9 +414,17 @@
       "status": "production",
       "access": "free",
       "icon": "🌸",
-      "tags": ["古文", "多読", "読解"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "古文",
+        "多読",
+        "読解"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-05-19"
     },
     {
@@ -282,9 +437,17 @@
       "status": "production",
       "access": "free",
       "icon": "🖌️",
-      "tags": ["漢文", "読解", "問題演習"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "漢文",
+        "読解",
+        "問題演習"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -297,9 +460,16 @@
       "status": "planned",
       "access": "free",
       "icon": "🀄",
-      "tags": ["漢文", "句形"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "漢文",
+        "句形"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2025-04-30"
     },
     {
@@ -313,9 +483,18 @@
       "access": "kampa",
       "planTier": "standard",
       "icon": "📐",
-      "tags": ["数学", "公式", "ドリル", "Anki"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "数学",
+        "公式",
+        "ドリル",
+        "Anki"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2025-04-30"
     },
     {
@@ -329,9 +508,17 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "💬",
-      "tags": ["数学", "AI", "問題演習"],
-      "targetLevel": ["高校"],
-      "techStack": ["Gemini API"],
+      "tags": [
+        "数学",
+        "AI",
+        "問題演習"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Gemini API"
+      ],
       "lastUpdated": "2025-04-30"
     },
     {
@@ -340,14 +527,20 @@
       "subject": "biology",
       "category": "memorize",
       "description": "(Ankiアプリ)赤シートの時代は終わり！共テレベルまでこの問題集でかなり行けるはず！",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/biology_basic",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🌱",
-      "tags": ["生物", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "生物",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-07-08"
     },
     {
@@ -360,9 +553,18 @@
       "status": "production",
       "access": "free",
       "icon": "🔬",
-      "tags": ["生物", "共テ", "センター試験", "問題演習"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js"],
+      "tags": [
+        "生物",
+        "共テ",
+        "センター試験",
+        "問題演習"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -376,9 +578,16 @@
       "access": "kampa",
       "planTier": "standard",
       "icon": "🧬",
-      "tags": ["生物", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "生物",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2025-05-28"
     },
     {
@@ -391,9 +600,16 @@
       "status": "beta",
       "access": "free",
       "icon": "⚗️",
-      "tags": ["化学", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js"],
+      "tags": [
+        "化学",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js"
+      ],
       "lastUpdated": "2026-05-28"
     },
     {
@@ -402,14 +618,20 @@
       "subject": "chemistry",
       "category": "memorize",
       "description": "(Ankiアプリ)化学も暗記！基礎事項を確実にせよ！かなりの問題数なので満点も目指せる",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/chemistry_basic",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🧪",
-      "tags": ["化学", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "化学",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-07-22"
     },
     {
@@ -423,9 +645,16 @@
       "access": "kampa",
       "planTier": "standard",
       "icon": "⚛️",
-      "tags": ["化学", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "化学",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2025-05-28"
     },
     {
@@ -434,14 +663,20 @@
       "subject": "history",
       "category": "memorize",
       "description": "(Ankiアプリ)世界史の用語集。標準3800語と、発展1200語を用意。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/sekaishi",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🏛",
-      "tags": ["世界史", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "世界史",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-10"
     },
     {
@@ -450,14 +685,20 @@
       "subject": "history",
       "category": "memorize",
       "description": "(Ankiアプリ)日本史の用語集。標準4300語と、発展1900語を用意。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/nihonshi",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🏯",
-      "tags": ["日本史", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "日本史",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-10"
     },
     {
@@ -471,9 +712,18 @@
       "access": "kampa",
       "planTier": "premium",
       "icon": "✒️",
-      "tags": ["世界史", "日本史", "記述"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js", "Gemini API"],
+      "tags": [
+        "世界史",
+        "日本史",
+        "記述"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "Gemini API"
+      ],
       "lastUpdated": "2026-05-14"
     },
     {
@@ -482,14 +732,20 @@
       "subject": "history",
       "category": "memorize",
       "description": "(Ankiアプリ)地理の用語集。共テ民は基本デッキをさっさと覚えて、過去問演習に時間をかけよう。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/chiri",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🌏",
-      "tags": ["地理", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "地理",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-14"
     },
     {
@@ -502,9 +758,18 @@
       "status": "production",
       "access": "free",
       "icon": "🗺️",
-      "tags": ["地理", "共テ", "資料読解", "問題演習"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js"],
+      "tags": [
+        "地理",
+        "共テ",
+        "資料読解",
+        "問題演習"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -517,9 +782,18 @@
       "status": "production",
       "access": "free",
       "icon": "🕰️",
-      "tags": ["世界史", "日本史", "歴史", "ドリル"],
-      "targetLevel": ["高校"],
-      "techStack": ["Next.js"],
+      "tags": [
+        "世界史",
+        "日本史",
+        "歴史",
+        "ドリル"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -528,14 +802,20 @@
       "subject": "civics",
       "category": "memorize",
       "description": "(Ankiアプリ)公共の用語集。共テ対策に。政経/倫理の前段階の超基本単語集。上位用発展デッキもある。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/koukyo",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "🤝",
-      "tags": ["公共", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "公共",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-08"
     },
     {
@@ -544,14 +824,20 @@
       "subject": "civics",
       "category": "memorize",
       "description": "(Ankiアプリ)政治・経済の用語集。共テ対策に。公共と重複しないようにしてある。公共と足して1400語。上位用発展デッキもある。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/seikei",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "💹",
-      "tags": ["政治・経済", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "政治・経済",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-08"
     },
     {
@@ -560,14 +846,20 @@
       "subject": "civics",
       "category": "memorize",
       "description": "(Ankiアプリ)倫理の用語集。共テ対策に。現代文対策にもなる。公共と足して1600語。上位用発展デッキもある。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/rinri",
       "status": "production",
-      "access": "kampa",
-      "planTier": "standard",
+      "access": "free",
       "icon": "⚖️",
-      "tags": ["倫理", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "倫理",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-05-08"
     },
     {
@@ -580,9 +872,18 @@
       "status": "production",
       "access": "free",
       "icon": "⭕",
-      "tags": ["政治・経済", "共テ", "過去問", "○✕問題"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "政治・経済",
+        "共テ",
+        "過去問",
+        "○✕問題"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -595,9 +896,18 @@
       "status": "production",
       "access": "free",
       "icon": "💭",
-      "tags": ["倫理", "共テ", "過去問", "○✕問題"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "倫理",
+        "共テ",
+        "過去問",
+        "○✕問題"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -606,13 +916,20 @@
       "subject": "information",
       "category": "memorize",
       "description": "(Ankiアプリ)あまり見かけない情報Ⅰの用語集。無料開放中。",
-      "url": "https://anki-seven-black.vercel.app/",
+      "url": "https://anki-seven-black.vercel.app/decks/joho1",
       "status": "production",
       "access": "free",
       "icon": "💻",
-      "tags": ["情報Ⅰ", "暗記"],
-      "targetLevel": ["高校"],
-      "techStack": ["Anki"],
+      "tags": [
+        "情報Ⅰ",
+        "暗記"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Anki"
+      ],
       "lastUpdated": "2026-04-30"
     },
     {
@@ -625,9 +942,18 @@
       "status": "production",
       "access": "free",
       "icon": "📚",
-      "tags": ["勉強法", "学習法", "エビデンス"],
-      "targetLevel": ["中学", "高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "勉強法",
+        "学習法",
+        "エビデンス"
+      ],
+      "targetLevel": [
+        "中学",
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-12-26"
     },
     {
@@ -640,9 +966,18 @@
       "status": "production",
       "access": "free",
       "icon": "📊",
-      "tags": ["共テ", "センター試験", "全科目", "まとめ"],
-      "targetLevel": ["高校"],
-      "techStack": ["静的HTML"],
+      "tags": [
+        "共テ",
+        "センター試験",
+        "全科目",
+        "まとめ"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
       "lastUpdated": "2026-12-26"
     }
   ]

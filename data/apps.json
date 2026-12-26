@@ -132,57 +132,6 @@
       "lastUpdated": "2026-05-29"
     },
     {
-      "id": "english-wordflow",
-      "name": "WordFlow(文脈型単語)",
-      "subject": "english",
-      "category": "vocabulary",
-      "description": "「ゆっくり英単語2000」を読解問題で定着させよう。問題は毎回AIが生成！Ankiと同様の間隔学習も搭載。塾長の趣味で多言語対応。",
-      "url": "https://vocab-lens-rho.vercel.app/",
-      "status": "production",
-      "access": "kampa",
-      "planTier": "premium",
-      "icon": "🧠",
-      "tags": [
-        "英語",
-        "単語",
-        "AI",
-        "Anki"
-      ],
-      "targetLevel": [
-        "高校"
-      ],
-      "techStack": [
-        "Next.js",
-        "Gemini API"
-      ],
-      "lastUpdated": "2026-04-30"
-    },
-    {
-      "id": "english-reading",
-      "name": "よむトレ（英語リーディング）",
-      "subject": "english",
-      "category": "reading",
-      "description": "AIがレベル別に英文と問題を生成。多読練習向け。",
-      "url": "https://reading-neon-two.vercel.app/",
-      "status": "production",
-      "access": "kampa",
-      "planTier": "premium",
-      "icon": "📖",
-      "tags": [
-        "英語",
-        "リーディング",
-        "AI"
-      ],
-      "targetLevel": [
-        "高校"
-      ],
-      "techStack": [
-        "Next.js",
-        "Gemini API"
-      ],
-      "lastUpdated": "2026-04-30"
-    },
-    {
       "id": "english-grammar",
       "name": "英文法・語法問題集",
       "subject": "english",
@@ -204,32 +153,6 @@
         "Anki"
       ],
       "lastUpdated": "2026-05-04"
-    },
-    {
-      "id": "english-writing",
-      "name": "英作文添削・暗記",
-      "subject": "english",
-      "category": "writing",
-      "description": "AIが英作文を添削。和文英訳と自由英作文に対応。中学レベルの基本例文から超難関大対策まで完備。初級と中級のストック問題は次の「暗記英文中学231・高校862」と同様の問題。添削してほしいならこちら、サクサク暗記したいならAnkiで。",
-      "url": "https://writing-rokujo.vercel.app/",
-      "status": "production",
-      "access": "kampa",
-      "planTier": "premium",
-      "icon": "✍️",
-      "tags": [
-        "英語",
-        "ライティング",
-        "AI",
-        "添削"
-      ],
-      "targetLevel": [
-        "高校"
-      ],
-      "techStack": [
-        "Next.js",
-        "Gemini API"
-      ],
-      "lastUpdated": "2026-04-30"
     },
     {
       "id": "english-en-ja",
@@ -256,31 +179,54 @@
       "lastUpdated": "2026-08-09"
     },
     {
-      "id": "english-speaking",
-      "name": "英会話練習",
+      "id": "english-writing-prompt",
+      "name": "和文英訳 AI添削プロンプト",
       "subject": "english",
-      "category": "speaking",
-      "description": "AIと音声で英会話。会話後にまとめてフィードバック。",
-      "url": "https://speaking-ten.vercel.app/",
-      "status": "beta",
-      "access": "kampa",
-      "planTier": "premium",
-      "icon": "🗣️",
+      "category": "writing",
+      "description": "手元のChatGPT / Claude / Geminiに貼って使える添削指示文を作成。基礎231・標準258・応用100問＋自由入力に対応（API・登録不要）。採点は目安です。",
+      "url": "https://prompt-tool-snowy.vercel.app/?tab=writing",
+      "status": "production",
+      "access": "free",
+      "icon": "✍️",
       "tags": [
         "英語",
-        "スピーキング",
-        "AI",
-        "音声"
+        "ライティング",
+        "プロンプト",
+        "添削"
       ],
       "targetLevel": [
         "高校"
       ],
       "techStack": [
         "Next.js",
-        "Gemini API",
-        "Google TTS"
+        "プロンプト生成"
       ],
-      "lastUpdated": "2026-04-30"
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "id": "english-free-writing-prompt",
+      "name": "自由英作文 AI添削プロンプト",
+      "subject": "english",
+      "category": "writing",
+      "description": "お題・語数・自分の英文から、語数自動計測つきの添削指示文を作成。手元のChatGPT / Claude / Geminiに貼って3観点で振り返れます。",
+      "url": "https://prompt-tool-snowy.vercel.app/?tab=free",
+      "status": "production",
+      "access": "free",
+      "icon": "📝",
+      "tags": [
+        "英語",
+        "自由英作文",
+        "プロンプト",
+        "添削"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "プロンプト生成"
+      ],
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "english-listening",
@@ -702,31 +648,6 @@
       "lastUpdated": "2026-05-10"
     },
     {
-      "id": "history-essay",
-      "name": "世界史・日本史記述対策",
-      "subject": "history",
-      "category": "drill",
-      "description": "気軽に記述問題対策、AIが添削します！世界史123問、日本史150問を用意。",
-      "url": "https://history-essay.vercel.app/",
-      "status": "production",
-      "access": "kampa",
-      "planTier": "premium",
-      "icon": "✒️",
-      "tags": [
-        "世界史",
-        "日本史",
-        "記述"
-      ],
-      "targetLevel": [
-        "高校"
-      ],
-      "techStack": [
-        "Next.js",
-        "Gemini API"
-      ],
-      "lastUpdated": "2026-05-14"
-    },
-    {
       "id": "history-geography",
       "name": "地理用語集",
       "subject": "history",
@@ -977,6 +898,33 @@
       ],
       "techStack": [
         "静的HTML"
+      ],
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "id": "history-essay-prompt",
+      "name": "世界史・日本史 論述AI添削プロンプト",
+      "subject": "history",
+      "category": "essay",
+      "description": "世界史123問・日本史150問＋自由入力に対応。字数自動計測と採点基準つきの指示文を作り、手元のAIで論述を本番基準かつ丁寧に添削できます。",
+      "url": "https://prompt-tool-snowy.vercel.app/?tab=history",
+      "status": "production",
+      "access": "free",
+      "icon": "📜",
+      "tags": [
+        "歴史",
+        "世界史",
+        "日本史",
+        "論述",
+        "プロンプト",
+        "添削"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "プロンプト生成"
       ],
       "lastUpdated": "2026-12-26"
     }

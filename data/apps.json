@@ -421,6 +421,32 @@
       "lastUpdated": "2026-12-27"
     },
     {
+      "id": "math-formula-drill",
+      "name": "数学公式即答ドリル",
+      "subject": "math",
+      "category": "drill",
+      "description": "sin60°や弧度法、微積分の定番公式まで、スマホでサクサク即答トレーニング！自動送りでテンポよく定着させ、図解付きでイメージも押さえられます。「初手瞬殺ドリル」へのステップアップにぴったり。",
+      "url": "https://math-koushiki-drill.vercel.app/",
+      "status": "production",
+      "access": "free",
+      "icon": "📐",
+      "tags": [
+        "数学",
+        "公式",
+        "ドリル",
+        "基礎",
+        "数Ⅲ"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "KaTeX"
+      ],
+      "lastUpdated": "2026-12-27"
+    },
+    {
       "id": "math-shote-drill",
       "name": "数学初手瞬殺ドリル",
       "subject": "math",
@@ -446,31 +472,6 @@
         "KaTeX"
       ],
       "lastUpdated": "2026-12-27"
-    },
-    {
-      "id": "math-formula-drill",
-      "name": "数学公式即答ドリル",
-      "subject": "math",
-      "category": "drill",
-      "description": "(Ankiで搭載予定)公式・基本値の即答訓練。三角関数の値、微積分の頻出形などをフラッシュカード式で。",
-      "url": "",
-      "status": "planned",
-      "access": "kampa",
-      "planTier": "standard",
-      "icon": "📐",
-      "tags": [
-        "数学",
-        "公式",
-        "ドリル",
-        "Anki"
-      ],
-      "targetLevel": [
-        "高校"
-      ],
-      "techStack": [
-        "Anki"
-      ],
-      "lastUpdated": "2025-04-30"
     },
     {
       "id": "math-conversation",

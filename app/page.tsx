@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import WhatsNew from "@/components/WhatsNew";
 import KampaInfo from "@/components/KampaInfo";
+import AnkiAllLink from "@/components/AnkiAllLink";
 import SubjectNav from "@/components/SubjectNav";
 import SubjectSection from "@/components/SubjectSection";
 import AboutJuku from "@/components/AboutJuku";
@@ -18,6 +19,7 @@ export default function HomePage() {
         <HeroSection />
         <WhatsNew />
         <KampaInfo />
+        <AnkiAllLink />
         <div className="bg-kinari-deep/30 border-y border-sumi/5 pb-8">
           <SubjectNav subjects={subjects} />
           {groups.map(({ subject, apps }) => (

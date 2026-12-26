@@ -9,7 +9,8 @@ export type Subject =
   | "physics"
   | "information"
   | "history"
-  | "civics";
+  | "civics"
+  | "general";
 
 export type AppStatus =
   | "production"
@@ -84,6 +85,7 @@ export const SUBJECT_NAMES: Record<Subject, string> = {
   information: "情報",
   history: "地理・歴史",
   civics: "公民",
+  general: "総合・学習法",
 };
 
 const data = appsData as AppsJson;

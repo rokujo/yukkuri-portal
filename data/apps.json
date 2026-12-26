@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-04-30",
+  "lastUpdated": "2026-12-26",
   "site": {
     "name": "ゆっくり塾",
     "tagline": "ゆっくり塾の、ありそうでなかった学習アプリ",
@@ -20,7 +20,7 @@
       "passwordRotationMonths": 6
     }
   },
-  "subjectOrder": ["english", "japanese", "math", "chemistry", "biology", "history", "civics", "information"],
+  "subjectOrder": ["english", "japanese", "math", "chemistry", "biology", "history", "civics", "information", "general"],
   "apps": [
     {
       "id": "anki",
@@ -228,19 +228,19 @@
       "lastUpdated": "2026-04-30"
     },
     {
-      "id": "japanese-kobun-tadoku",
-      "name": "古文多読教材",
+      "id": "japanese-kobun-100",
+      "name": "古文読解100本ノック",
       "subject": "japanese",
       "category": "kobun",
-      "description": "古文読解問題を大量に解こう！たくさん読めば何とかなる！100問実装予定（17問実装済み）。",
+      "description": "古文読解問題を100問収録！たくさん読んで解けば古文は自然と読めるようになる。",
       "url": "https://greenfrog.sakura.ne.jp/jpc100",
-      "status": "beta",
+      "status": "production",
       "access": "free",
       "icon": "📜",
       "tags": ["古文", "多読", "読解"],
       "targetLevel": ["高校"],
       "techStack": ["静的HTML"],
-      "lastUpdated": "2026-04-30"
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "japanese-kobun-bunseki",
@@ -271,6 +271,21 @@
       "targetLevel": ["高校"],
       "techStack": ["静的HTML"],
       "lastUpdated": "2026-05-19"
+    },
+    {
+      "id": "japanese-kanbun-reading",
+      "name": "漢文読解問題集",
+      "subject": "japanese",
+      "category": "kanbun",
+      "description": "漢文の読解問題演習アプリ。現在30問を収録（問題は順次増設予定）。",
+      "url": "https://greenfrog.sakura.ne.jp/kanbun",
+      "status": "production",
+      "access": "free",
+      "icon": "🖌️",
+      "tags": ["漢文", "読解", "問題演習"],
+      "targetLevel": ["高校"],
+      "techStack": ["静的HTML"],
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "japanese-kanbun-kukei",
@@ -334,6 +349,21 @@
       "targetLevel": ["高校"],
       "techStack": ["Anki"],
       "lastUpdated": "2026-07-08"
+    },
+    {
+      "id": "biology-kyote-drill",
+      "name": "共テ・センター生物問題演習",
+      "subject": "biology",
+      "category": "drill",
+      "description": "共通テスト・センター試験の生物問題演習アプリ。知識確認から考察問題まで幅広く対策。",
+      "url": "https://kyote-bio-drill.vercel.app/",
+      "status": "production",
+      "access": "free",
+      "icon": "🔬",
+      "tags": ["生物", "共テ", "センター試験", "問題演習"],
+      "targetLevel": ["高校"],
+      "techStack": ["Next.js"],
+      "lastUpdated": "2026-12-26"
     },
     {
       "id": "biology-anki",
@@ -463,6 +493,36 @@
       "lastUpdated": "2026-05-14"
     },
     {
+      "id": "history-geo-drill",
+      "name": "共テ地理資料読解問題300問",
+      "subject": "history",
+      "category": "drill",
+      "description": "共通テスト地理の資料・統計・地図読解問題を300問収録。実戦的な読解力を徹底演習。",
+      "url": "https://kyote-geo-drill.vercel.app",
+      "status": "production",
+      "access": "free",
+      "icon": "🗺️",
+      "tags": ["地理", "共テ", "資料読解", "問題演習"],
+      "targetLevel": ["高校"],
+      "techStack": ["Next.js"],
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "id": "history-3d-drill",
+      "name": "歴史立体化ドリル",
+      "subject": "history",
+      "category": "drill",
+      "description": "時代の流れやつながりを立体的に整理して定着させる歴史演習ドリル。",
+      "url": "https://web-steel-chi-23.vercel.app",
+      "status": "production",
+      "access": "free",
+      "icon": "🕰️",
+      "tags": ["世界史", "日本史", "歴史", "ドリル"],
+      "targetLevel": ["高校"],
+      "techStack": ["Next.js"],
+      "lastUpdated": "2026-12-26"
+    },
+    {
       "id": "civics-public",
       "name": "公共用語集",
       "subject": "civics",
@@ -511,6 +571,36 @@
       "lastUpdated": "2026-05-08"
     },
     {
+      "id": "civics-seikei-ox",
+      "name": "共テ政経 ○✕問題集",
+      "subject": "civics",
+      "category": "drill",
+      "description": "共通テスト政治・経済の過去問をベースにした○✕問題集。スキマ時間で正誤判定力を鍛える。",
+      "url": "https://greenfrog.sakura.ne.jp/kyote/kakomon/ox/seikei/",
+      "status": "production",
+      "access": "free",
+      "icon": "⭕",
+      "tags": ["政治・経済", "共テ", "過去問", "○✕問題"],
+      "targetLevel": ["高校"],
+      "techStack": ["静的HTML"],
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "id": "civics-ethics-ox",
+      "name": "共テ倫理 ○✕問題集",
+      "subject": "civics",
+      "category": "drill",
+      "description": "共通テスト倫理の過去問をベースにした○✕問題集。思想・用語の正確な理解をテンポよく確認。",
+      "url": "https://greenfrog.sakura.ne.jp/kyote/kakomon/ox/ethics/",
+      "status": "production",
+      "access": "free",
+      "icon": "💭",
+      "tags": ["倫理", "共テ", "過去問", "○✕問題"],
+      "targetLevel": ["高校"],
+      "techStack": ["静的HTML"],
+      "lastUpdated": "2026-12-26"
+    },
+    {
       "id": "information-words",
       "name": "情報Ⅰ用語集",
       "subject": "information",
@@ -524,6 +614,36 @@
       "targetLevel": ["高校"],
       "techStack": ["Anki"],
       "lastUpdated": "2026-04-30"
+    },
+    {
+      "id": "general-sel",
+      "name": "スタディ・エビデンス・ラボ（SEL）｜科学的勉強法図鑑 100選",
+      "subject": "general",
+      "category": "study-method",
+      "description": "認知心理学・教育研究のエビデンスに基づく効果的な勉強法を100選にまとめた図鑑。",
+      "url": "https://greenfrog.sakura.ne.jp/SEL/",
+      "status": "production",
+      "access": "free",
+      "icon": "📚",
+      "tags": ["勉強法", "学習法", "エビデンス"],
+      "targetLevel": ["中学", "高校"],
+      "techStack": ["静的HTML"],
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "id": "general-kyote-30years",
+      "name": "センター試験・共通テスト 30年全科目まとめ（1997–2026）",
+      "subject": "general",
+      "category": "exam",
+      "description": "1997〜2026年のセンター試験・共通テスト全科目の情報を30年分まとめたアーカイブ。",
+      "url": "https://greenfrog.sakura.ne.jp/kyote/",
+      "status": "production",
+      "access": "free",
+      "icon": "📊",
+      "tags": ["共テ", "センター試験", "全科目", "まとめ"],
+      "targetLevel": ["高校"],
+      "techStack": ["静的HTML"],
+      "lastUpdated": "2026-12-26"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-28",
   "site": {
     "name": "ゆっくり塾",
     "tagline": "ゆっくり塾の、ありそうでなかった学習アプリ",
@@ -88,19 +88,21 @@
     },
     {
       "id": "english-yukkuri2000-reader",
-      "name": "ゆっくり速読2000",
+      "name": "ゆっくり速単2000",
       "subject": "english",
       "category": "reading",
-      "description": "ゆっくり英単語2000（大学受験必須単語）から1000語以上を高密度に詰め込んだ長文を読んで、語彙の定着を図る。難解な構文は極力排し、語彙に集中できる。",
-      "url": "https://greenfrog.sakura.ne.jp/yukkuri/reader.html",
+      "description": "ゆっくり英単語2000の全2,000語を、レベル別の100本の英文で読むアプリ。音声読み上げ・タップ辞書・和訳切替つき。",
+      "url": "https://greenfrog.sakura.ne.jp/yukkuri/sokutan/index.html",
       "status": "production",
       "access": "free",
       "icon": "📘",
       "tags": [
         "英語",
+        "速単",
         "速読",
-        "読解",
-        "長文"
+        "単語",
+        "長文",
+        "音声"
       ],
       "targetLevel": [
         "高校"
@@ -108,7 +110,7 @@
       "techStack": [
         "静的HTML"
       ],
-      "lastUpdated": "2026-05-22"
+      "lastUpdated": "2026-12-28"
     },
     {
       "id": "english-yukkuri2000-story",

@@ -87,10 +87,10 @@ const PORTAL_COPY_OVERRIDES: Record<string, CopyOverride> = {
     order: 4,
   },
   "english-yukkuri2000-reader": {
-    title: "ゆっくり速読2000",
-    desc: "ゆっくり英単語2000から1,000語以上を高密度に詰めた長文。語彙の定着向けです。",
+    title: "ゆっくり速単2000",
+    desc: "ゆっくり英単語2000の全2,000語を、レベル別の100本の英文で読むアプリ。音声読み上げ・タップ辞書・和訳切替つき。",
     meta: "解く・長文読解",
-    searchExtra: "長文 語彙",
+    searchExtra: "速単 速読 長文 語彙 単語 音声 辞書 100本",
     order: 5,
   },
   "english-yukkuri2000-story": {

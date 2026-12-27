@@ -1,15 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
-import { getSite } from "@/lib/apps";
 import InstallPrompt from "@/components/InstallPrompt";
 
-const site = getSite();
-
 export const metadata: Metadata = {
-  title: `${site.name} ｜ 学習アプリ`,
-  description: site.description,
-  applicationName: site.name,
+  title: "上松ゆっくり塾｜道具箱",
+  description:
+    "単語、用語、過去問演習、記述の添削。長野高校から歩いて3分の小さな個別指導塾で、実際に使っている学習道具をそのまま置いておきます。",
+  applicationName: "上松ゆっくり塾｜道具箱",
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
@@ -28,8 +26,9 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: `${site.name} ｜ 学習アプリ`,
-    description: site.description,
+    title: "上松ゆっくり塾｜道具箱",
+    description:
+      "長野高校から歩いて3分の小さな塾で、実際に使っている学習道具をそのまま置いておきます。",
     type: "website",
     locale: "ja_JP",
   },

@@ -31,6 +31,7 @@
     "english",
     "japanese",
     "math",
+    "physics",
     "chemistry",
     "biology",
     "history",
@@ -524,6 +525,34 @@
         "Gemini API"
       ],
       "lastUpdated": "2025-04-30"
+    },
+    {
+      "id": "physics-formula-drill",
+      "name": "物理公式・法則 即答ドリル",
+      "subject": "physics",
+      "category": "drill",
+      "description": "力学・熱力学・波動・電磁気・原子・単位次元の公式と法則を、スマホでテンポよく即答トレーニング！自動送り・図解付きでイメージごと定着させられます。",
+      "url": "https://physics-koushiki-drill.vercel.app/",
+      "status": "production",
+      "access": "free",
+      "icon": "⚡",
+      "tags": [
+        "物理",
+        "公式",
+        "法則",
+        "ドリル",
+        "基礎",
+        "力学",
+        "電磁気"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "KaTeX"
+      ],
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "biology-basic-anki",

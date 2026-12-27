@@ -176,33 +176,40 @@ const PORTAL_COPY_OVERRIDES: Record<string, CopyOverride> = {
   },
 
   // 理科
+  "physics-formula-drill": {
+    title: "物理公式・法則 即答ドリル",
+    desc: "力学・熱力学・波動・電磁気・原子の定番公式をスマホで即答トレーニング。自動送り・図解つき。",
+    meta: "覚える・公式ドリル",
+    searchExtra: "物理 公式 法則 力学 熱力学 波動 電磁気 原子 単位 次元",
+    order: 1,
+  },
   "chemistry-memorize": {
     title: "化学暗記帳",
     desc: "半反応式、無機の色・沈殿、有機の反応など、覚えることが多い範囲を復習できます。",
     meta: "覚える・復習",
     searchExtra: "化学 無機 有機 半反応式",
-    order: 1,
+    order: 2,
   },
   "chemistry-basic-anki": {
     title: "化学基礎問題集",
     desc: "共通テストに必要な基本事項をひととおり確認できます。",
     meta: "覚える・暗記カード",
     searchExtra: "化学基礎 共テ",
-    order: 2,
+    order: 3,
   },
   "biology-basic-anki": {
     title: "生物基礎問題集",
     desc: "赤シートの代わりに使える、共通テスト向けの生物基礎カードです。",
     meta: "覚える・暗記カード",
     searchExtra: "生物基礎 共テ",
-    order: 3,
+    order: 4,
   },
   "biology-kyote-drill": {
     title: "共テ・センター生物 問題演習",
     desc: "知識確認から考察問題まで幅広く解ける演習ツールです。",
     meta: "解く・共テ演習",
     searchExtra: "共テ センター生物",
-    order: 4,
+    order: 5,
   },
 
   // 地歴

@@ -209,7 +209,7 @@
       "name": "自由英作文 AI添削プロンプト",
       "subject": "english",
       "category": "writing",
-      "description": "お題・語数・自分の英文から、語数自動計測つきの添削指示文を作成。手元のChatGPT / Claude / Geminiに貼って3観点で振り返れます。",
+      "description": "収録30問＋自由入力に対応。お題・語数・自分の英文から、語数自動計測つきの添削指示文を作成。手元のChatGPT / Claude / Geminiに貼って3観点で振り返れます。",
       "url": "https://prompt-tool-snowy.vercel.app/?tab=free",
       "status": "production",
       "access": "free",
@@ -227,7 +227,7 @@
         "Next.js",
         "プロンプト生成"
       ],
-      "lastUpdated": "2026-12-26"
+      "lastUpdated": "2026-12-27"
     },
     {
       "id": "english-listening",
@@ -462,6 +462,33 @@
         "初手",
         "定石",
         "共テ",
+        "国公立二次",
+        "数Ⅲ"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "KaTeX"
+      ],
+      "lastUpdated": "2026-12-27"
+    },
+    {
+      "id": "math-debug-drill",
+      "name": "数学記述答案デバッグ",
+      "subject": "math",
+      "category": "drill",
+      "description": "一見正しそうな記述答案の中から、最初に論理が崩れた1行をタップで見抜く減点防止トレーニング。満点答案も混ぜた実戦仕様で、同値性や条件漏れに気づく目を養えます。",
+      "url": "https://math-debug-drill.vercel.app/",
+      "status": "production",
+      "access": "free",
+      "icon": "🔍",
+      "tags": [
+        "数学",
+        "記述",
+        "添削",
+        "減点対策",
         "国公立二次",
         "数Ⅲ"
       ],

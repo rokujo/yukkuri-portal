@@ -39,12 +39,6 @@ export default function Footer() {
             </a>
           )}
           <a
-            href="/tokushoho"
-            className="block text-sumi-soft hover:text-ai transition-colors"
-          >
-            特定商取引法に基づく表記
-          </a>
-          <a
             href="#top"
             className="block text-sumi-soft hover:text-ai transition-colors"
           >

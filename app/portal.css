@@ -1,5 +1,5 @@
 /* 新ポータル（上松ゆっくり塾｜道具箱）専用スタイル。
-   /tokushoho や /students へ影響しないよう .portal-page 配下にスコープする。 */
+   /students へ影響しないよう .portal-page 配下にスコープする。 */
 
 .portal-page {
   --bg: #ffffff;

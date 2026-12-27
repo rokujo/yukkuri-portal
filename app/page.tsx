@@ -110,8 +110,8 @@ export default function HomePage() {
 
         <footer className="site-footer">
           <span>© 上松ゆっくり塾（長野市）</span>
-          <div className="footer-links">
-            {site.requestFormUrl && (
+          {site.requestFormUrl && (
+            <div className="footer-links">
               <a
                 className="footer-link"
                 href={site.requestFormUrl}
@@ -120,11 +120,8 @@ export default function HomePage() {
               >
                 教材リクエスト ↗
               </a>
-            )}
-            <a className="footer-link" href="/tokushoho">
-              特定商取引法に基づく表記
-            </a>
-          </div>
+            </div>
+          )}
         </footer>
       </main>
     </div>

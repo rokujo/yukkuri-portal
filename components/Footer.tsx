@@ -28,6 +28,16 @@ export default function Footer() {
           >
             塾ブログ（note）↗
           </a>
+          {site.requestFormUrl && (
+            <a
+              href={site.requestFormUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block text-sumi-soft hover:text-ai transition-colors"
+            >
+              教材リクエスト ↗
+            </a>
+          )}
           <a
             href="/tokushoho"
             className="block text-sumi-soft hover:text-ai transition-colors"

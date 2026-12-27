@@ -64,6 +64,7 @@ export type SiteInfo = {
   tagline: string;
   description: string;
   blogUrl: string;
+  requestFormUrl?: string;
   kampaInfo: KampaInfo;
 };
 

@@ -5,6 +5,7 @@ import KampaInfo from "@/components/KampaInfo";
 import AnkiAllLink from "@/components/AnkiAllLink";
 import SubjectNav from "@/components/SubjectNav";
 import SubjectSection from "@/components/SubjectSection";
+import RequestBanner from "@/components/RequestBanner";
 import AboutJuku from "@/components/AboutJuku";
 import Footer from "@/components/Footer";
 import { getAppsBySubject } from "@/lib/apps";
@@ -26,6 +27,7 @@ export default function HomePage() {
             <SubjectSection key={subject} subject={subject} apps={apps} />
           ))}
         </div>
+        <RequestBanner />
         <AboutJuku />
       </main>
       <Footer />

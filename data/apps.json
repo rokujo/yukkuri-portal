@@ -555,6 +555,34 @@
       "lastUpdated": "2026-12-27"
     },
     {
+      "id": "physics-shote-drill",
+      "name": "物理初手瞬殺ドリル",
+      "subject": "physics",
+      "category": "drill",
+      "description": "紙とペンは不要！問題を見た瞬間に「最初の一手（立式方針）」を見抜くスマホ専用トレーニング。力学・熱力学・波動・電磁気・原子の定番定石を図解付きで身につけられます。",
+      "url": "https://physics-shote-drill.vercel.app/",
+      "status": "production",
+      "access": "free",
+      "icon": "🧭",
+      "tags": [
+        "物理",
+        "初手",
+        "定石",
+        "共テ",
+        "国公立二次",
+        "力学",
+        "電磁気"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "Next.js",
+        "KaTeX"
+      ],
+      "lastUpdated": "2026-12-27"
+    },
+    {
       "id": "biology-basic-anki",
       "name": "生物基礎問題集",
       "subject": "biology",

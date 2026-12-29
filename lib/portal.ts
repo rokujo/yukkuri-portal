@@ -145,10 +145,10 @@ const PORTAL_COPY_OVERRIDES: Record<string, CopyOverride> = {
     order: 4,
   },
   "japanese-kobun-genji": {
-    title: "源氏物語を読む",
-    desc: "現代語訳と詳しい解説つき。いまは桐壺・帚木の2帖に対応しています。",
+    title: "源氏物語 学習文庫",
+    desc: "全54帖に対応。現代語訳と詳しい解説つきで、和歌・敬語・古文常識までまとめて学べます。",
     meta: "調べる・現代語訳",
-    searchExtra: "源氏物語 桐壺 帚木 古文 現代語訳",
+    searchExtra: "源氏物語 学習文庫 54帖 全54帖 古文 現代語訳 和歌 敬語",
     order: 5,
   },
 

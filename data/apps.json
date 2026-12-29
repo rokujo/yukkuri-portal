@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "site": {
     "name": "ゆっくり塾",
     "tagline": "ゆっくり塾の、ありそうでなかった学習アプリ",
@@ -356,11 +356,11 @@
     },
     {
       "id": "japanese-kobun-genji",
-      "name": "源氏物語全訳",
+      "name": "源氏物語 学習文庫",
       "subject": "japanese",
       "category": "kobun",
-      "description": "源氏物語を読んでみよう！現代語訳、詳細な解説付き。重要用語から和歌、敬語、古文常識まで総合的に学べる。こいつを多読すれば古文は楽勝！現在、2/54帖対応。",
-      "url": "https://greenfrog.sakura.ne.jp/genji",
+      "description": "源氏物語の全54帖を現代語訳・詳細な解説付きで読める学習文庫。重要用語から和歌、敬語、古文常識まで総合的に学べます。",
+      "url": "https://greenfrog.sakura.ne.jp/genji/new/",
       "status": "production",
       "access": "free",
       "icon": "🌸",
@@ -375,7 +375,7 @@
       "techStack": [
         "静的HTML"
       ],
-      "lastUpdated": "2026-05-19"
+      "lastUpdated": "2026-12-29"
     },
     {
       "id": "japanese-kanbun-reading",

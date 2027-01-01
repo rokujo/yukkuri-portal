@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2027-01-02",
   "site": {
     "name": "ゆっくり塾",
     "tagline": "ゆっくり塾の、ありそうでなかった学習アプリ",
@@ -288,17 +288,19 @@
     },
     {
       "id": "japanese-kobun-tangoi",
-      "name": "ゆっくり古文単語288",
+      "name": "ゆっくり古文単語300",
       "subject": "japanese",
       "category": "kobun",
-      "description": "(Ankiアプリ)独自にセレクトした288単語。例文アリ。",
-      "url": "https://anki-seven-black.vercel.app/decks/yukkuri_k",
+      "description": "(Ankiアプリ)「ゆっくり古文速単」と連動した重要古文単語300語デッキ。速単と併用して効率よく定着できます。",
+      "url": "https://anki-seven-black.vercel.app/decks/yukkuri_kobun_300",
       "status": "production",
       "access": "free",
       "icon": "🎴",
       "tags": [
         "古文",
-        "単語"
+        "単語",
+        "速単",
+        "Anki"
       ],
       "targetLevel": [
         "高校"
@@ -306,7 +308,32 @@
       "techStack": [
         "Anki"
       ],
-      "lastUpdated": "2026-04-30"
+      "lastUpdated": "2027-01-02"
+    },
+    {
+      "id": "japanese-kobun-sokutan",
+      "name": "ゆっくり古文速単",
+      "subject": "japanese",
+      "category": "kobun",
+      "description": "重要古文単語300語を古典原文全40編＋補遺で完全網羅。「ゆっくり古文単語300」と連動し、文法・古文常識もまとめて学べます。",
+      "url": "https://greenfrog.sakura.ne.jp/jpc-sokutan",
+      "status": "production",
+      "access": "free",
+      "icon": "📖",
+      "tags": [
+        "古文",
+        "速単",
+        "単語",
+        "読解",
+        "古文常識"
+      ],
+      "targetLevel": [
+        "高校"
+      ],
+      "techStack": [
+        "静的HTML"
+      ],
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "japanese-kobun-100",

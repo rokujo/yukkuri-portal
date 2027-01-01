@@ -117,39 +117,46 @@ const PORTAL_COPY_OVERRIDES: Record<string, CopyOverride> = {
 
   // 国語
   "japanese-kobun-tangoi": {
-    title: "ゆっくり古文単語288",
-    desc: "独自に精選した古文単語288語。全語に例文つき。",
+    title: "ゆっくり古文単語300",
+    desc: "「ゆっくり古文速単」と連動した重要古文単語300語の暗記カード。速単と併用して効率よく定着できます。",
     meta: "覚える・暗記カード",
-    searchExtra: "古文 単語",
+    searchExtra: "古文 単語 300 速単 連動",
     order: 1,
+  },
+  "japanese-kobun-sokutan": {
+    title: "ゆっくり古文速単",
+    desc: "重要古文単語300語を古典原文全40編＋補遺で完全網羅。「ゆっくり古文単語300」と連動し、文法・古文常識も学べます。",
+    meta: "解く・読解演習",
+    searchExtra: "古文 速単 300語 40編 文法 古文常識 連動",
+    order: 2,
   },
   "japanese-kobun-100": {
     title: "古文読解100本ノック",
     desc: "古文の読解問題を100問収録。数をこなして読む感覚をつかめます。",
     meta: "解く・読解演習",
     searchExtra: "古文 読解",
-    order: 2,
+    order: 3,
   },
   "japanese-kanbun-reading": {
     title: "漢文読解問題集",
     desc: "漢文の読解演習。いまは30問を収録しています。",
     meta: "解く・読解演習",
     searchExtra: "漢文 読解",
-    order: 3,
+    order: 4,
   },
   "japanese-kanbun-kukei": {
     title: "漢文句形100＋重要漢字100",
     desc: "大学入試必須の漢文句形100と重要漢字100を、縦書き・訓点付きで収録した暗記カードです。",
     meta: "覚える・暗記カード",
     searchExtra: "漢文 句形 重要漢字 訓点",
-    order: 4,
+    order: 5,
   },
   "japanese-kobun-genji": {
     title: "源氏物語 学習文庫",
     desc: "全54帖に対応。現代語訳と詳しい解説つきで、和歌・敬語・古文常識までまとめて学べます。",
     meta: "調べる・現代語訳",
     searchExtra: "源氏物語 学習文庫 54帖 全54帖 古文 現代語訳 和歌 敬語",
-    order: 5,
+    order: 6,
   },
 
   // 数学

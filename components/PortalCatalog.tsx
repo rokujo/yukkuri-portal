@@ -2,19 +2,47 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { track } from "@vercel/analytics";
-import type { PortalGroup, PortalPick, PortalSubject } from "@/lib/portal";
+import type {
+  PortalGroup,
+  PortalItem,
+  PortalPick,
+  PortalSubject,
+} from "@/lib/portal";
 
 type Props = {
   groups: PortalGroup[];
   picks: PortalPick[];
+  recentItems: PortalItem[];
   subjects: PortalSubject[];
 };
 
-export default function PortalCatalog({ groups, picks, subjects }: Props) {
+function formatShortDate(yyyymmdd: string): string {
+  const parts = yyyymmdd.split("-");
+  if (parts.length !== 3) return yyyymmdd;
+  return `${parseInt(parts[1], 10)}/${parseInt(parts[2], 10)}`;
+}
+
+export default function PortalCatalog({
+  groups,
+  picks,
+  recentItems,
+  subjects,
+}: Props) {
   const [currentSubject, setCurrentSubject] = useState<PortalSubject>("すべて");
   const [currentQuery, setCurrentQuery] = useState("");
   const composingRef = useRef(false);
-  const validSubjects = useMemo(() => new Set<string>(subjects), [subjects]);
+  const hasNewItems = useMemo(
+    () => groups.some((g) => g.items.some((i) => i.isNew)),
+    [groups]
+  );
+  const visibleSubjects = useMemo(
+    () => (hasNewItems ? subjects : subjects.filter((s) => s !== "新着")),
+    [hasNewItems, subjects]
+  );
+  const validSubjects = useMemo(
+    () => new Set<string>(visibleSubjects),
+    [visibleSubjects]
+  );
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -42,7 +70,10 @@ export default function PortalCatalog({ groups, picks, subjects }: Props) {
       .map((group) => {
         const items = group.items.filter((item) => {
           const matchSubj =
-            currentSubject === "すべて" || item.group === currentSubject;
+            currentSubject === "すべて" ||
+            (currentSubject === "新着"
+              ? item.isNew
+              : item.group === currentSubject);
           const matchQ =
             !normalizedQuery || item.searchText.includes(normalizedQuery);
           return matchSubj && matchQ;
@@ -85,7 +116,7 @@ export default function PortalCatalog({ groups, picks, subjects }: Props) {
           />
         </div>
         <div className="subject-bar" role="group" aria-label="科目で絞り込む">
-          {subjects.map((subject) => (
+          {visibleSubjects.map((subject) => (
             <button
               key={subject}
               type="button"
@@ -133,6 +164,47 @@ export default function PortalCatalog({ groups, picks, subjects }: Props) {
           ))}
         </div>
       </section>
+
+      {recentItems.length > 0 && (
+        <section
+          className="picks-section"
+          id="recentSection"
+          aria-labelledby="recentHeading"
+          hidden={!showPicks}
+        >
+          <div className="section-bar">
+            <h2 id="recentHeading">最近の追加</h2>
+            <span className="section-count">
+              直近14日・最新{recentItems.length}件
+            </span>
+          </div>
+          <div className="picks-grid">
+            {recentItems.map((item) => (
+              <a
+                key={item.id}
+                className="pick-item"
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  track("app_click", {
+                    appId: item.id,
+                    appName: item.title,
+                    subject: item.subject,
+                    access: "free",
+                  })
+                }
+              >
+                <span className="pick-purpose">
+                  NEW・{formatShortDate(item.lastUpdated)}｜{item.group}
+                </span>
+                <span className="pick-title">{item.title}</span>
+                <span className="pick-desc">{item.desc}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="catalog-section" aria-labelledby="catalogHeading">
         <div className="section-bar">
@@ -185,6 +257,7 @@ export default function PortalCatalog({ groups, picks, subjects }: Props) {
                       <span className="item-meta">{item.meta}</span>
                       <span className="item-main">
                         <span className="item-title">{item.title}</span>
+                        {item.isNew && <span className="new-badge">NEW</span>}
                         <span className="item-desc">{item.desc}</span>
                       </span>
                       <span className="item-arrow" aria-hidden="true">

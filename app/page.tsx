@@ -1,11 +1,17 @@
 import "./portal.css";
 import PortalCatalog from "@/components/PortalCatalog";
 import { getSite } from "@/lib/apps";
-import { getPortalGroups, PORTAL_PICKS, PORTAL_SUBJECTS } from "@/lib/portal";
+import {
+  getPortalGroups,
+  getRecentPortalItems,
+  PORTAL_PICKS,
+  PORTAL_SUBJECTS,
+} from "@/lib/portal";
 
 export default function HomePage() {
   const site = getSite();
   const groups = getPortalGroups();
+  const recentItems = getRecentPortalItems(groups, 3);
 
   return (
     <div className="portal-page">
@@ -40,6 +46,7 @@ export default function HomePage() {
         <PortalCatalog
           groups={groups}
           picks={PORTAL_PICKS}
+          recentItems={recentItems}
           subjects={PORTAL_SUBJECTS}
         />
 

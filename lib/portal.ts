@@ -3,6 +3,7 @@ import type { AppData, AppsJson, Subject } from "./apps";
 
 export type PortalSubject =
   | "すべて"
+  | "新着"
   | "英語"
   | "国語"
   | "数学"
@@ -12,8 +13,11 @@ export type PortalSubject =
   | "情報Ⅰ"
   | "学習法・資料";
 
+type PortalGroupName = Exclude<PortalSubject, "すべて" | "新着">;
+
 export const PORTAL_SUBJECTS: PortalSubject[] = [
   "すべて",
+  "新着",
   "英語",
   "国語",
   "数学",
@@ -24,7 +28,7 @@ export const PORTAL_SUBJECTS: PortalSubject[] = [
   "学習法・資料",
 ];
 
-const GROUP_ORDER: Exclude<PortalSubject, "すべて">[] = [
+const GROUP_ORDER: PortalGroupName[] = [
   "英語",
   "国語",
   "数学",
@@ -35,7 +39,7 @@ const GROUP_ORDER: Exclude<PortalSubject, "すべて">[] = [
   "学習法・資料",
 ];
 
-const SUBJECT_TO_GROUP: Record<Subject, Exclude<PortalSubject, "すべて">> = {
+const SUBJECT_TO_GROUP: Record<Subject, PortalGroupName> = {
   english: "英語",
   japanese: "国語",
   math: "数学",
@@ -339,16 +343,33 @@ export type PortalItem = {
   desc: string;
   meta: string;
   url: string;
-  group: Exclude<PortalSubject, "すべて">;
+  group: PortalGroupName;
   subject: Subject;
   searchText: string;
   order: number;
+  lastUpdated: string;
+  isNew: boolean;
 };
 
 export type PortalGroup = {
-  name: Exclude<PortalSubject, "すべて">;
+  name: PortalGroupName;
   items: PortalItem[];
 };
+
+const NEW_DAYS_WINDOW = 14;
+
+function isWithinDaysJst(
+  dateStr: string,
+  days: number,
+  now: Date = new Date()
+): boolean {
+  const parsed = /^\d{4}-\d{2}-\d{2}$/.test(dateStr)
+    ? new Date(`${dateStr}T00:00:00+09:00`)
+    : new Date(dateStr);
+  if (Number.isNaN(parsed.getTime())) return false;
+  const diffDays = (now.getTime() - parsed.getTime()) / (1000 * 60 * 60 * 24);
+  return diffDays >= 0 && diffDays <= days;
+}
 
 export type PortalPick = {
   id: string;
@@ -405,11 +426,12 @@ export function getPortalGroups(): PortalGroup[] {
       Boolean(app.url && app.url.trim() !== "")
   );
 
-  const buckets = new Map<Exclude<PortalSubject, "すべて">, PortalItem[]>();
+  const buckets = new Map<PortalGroupName, PortalItem[]>();
   for (const group of GROUP_ORDER) {
     buckets.set(group, []);
   }
 
+  const now = new Date();
   for (const app of liveApps) {
     const group = SUBJECT_TO_GROUP[app.subject];
     const override = PORTAL_COPY_OVERRIDES[app.id];
@@ -438,6 +460,8 @@ export function getPortalGroups(): PortalGroup[] {
       subject: app.subject,
       searchText,
       order: override?.order ?? 999,
+      lastUpdated: app.lastUpdated,
+      isNew: isWithinDaysJst(app.lastUpdated, NEW_DAYS_WINDOW, now),
     });
   }
 
@@ -446,4 +470,15 @@ export function getPortalGroups(): PortalGroup[] {
     items.sort((a, b) => a.order - b.order);
     return { name, items };
   }).filter((g) => g.items.length > 0);
+}
+
+export function getRecentPortalItems(
+  groups: PortalGroup[],
+  limit: number = 3
+): PortalItem[] {
+  return groups
+    .flatMap((g) => g.items)
+    .filter((item) => item.isNew)
+    .sort((a, b) => b.lastUpdated.localeCompare(a.lastUpdated))
+    .slice(0, limit);
 }
